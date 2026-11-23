@@ -62,7 +62,7 @@ const WS=[
    {key:true,t:"Linking people to the media they consume",s:"The first wave of the Web & Media Diets Observatory, on at least two platforms.",full:`The first wave of the Web & Media Diets Observatory will go live, covering at least two platforms. A new tool will let researchers retrieve archived web pages from the KB web collection by URL, and a proof-of-concept pipeline will ingest the news websites that respondents actually visited.`},
    {t:"Frameworks for media usage research",s:"A metadata model, a position paper and pilot research projects.",full:`A refined metadata model, a position paper on the Netherlands Media Corpus and a plan for audiovisual collections will be delivered. Pilot research projects will test two routes: from individuals to the content they saw, and from content in one archive to related content in others.`}],
   items:[["Data collections: international surveys",773953],["Online panels: LISS and PANL",1882410,"incl. €216,410 PANL"],["Netherlands Media Corpus",518913]],
-  budgetText:`The planned 2027 expenditure for the Observatory is €3,175,226. Part of this total budget will be directed to data collections, to support international surveys and innovations, totalling €773,953. The investment in maintenance and improvements of Online Panels amounts to €1,882,410, including €216,410 for the launch and maintenance of PANL. The planned expenditure on the Netherlands Media Corpus is €518,913 for Web and Media diets collection and the first NMC pilots.`},
+  budgetText:`The planned 2027 expenditure for the Observatory is €3,175,276. Part of this total budget will be directed to data collections, to support international surveys and innovations, totalling €773,953. The investment in maintenance and improvements of Online Panels amounts to €1,882,410, including €216,410 for the launch and maintenance of PANL. The planned expenditure on the Netherlands Media Corpus is €518,913 for Web and Media diets collection and the first NMC pilots.`},
 
  {id:"laboratory",name:"Laboratory",color:"var(--ws-lab)",img:"img/odissei-network.jpg",alt:"Researchers talking during a break at the ODISSEI Conference",credit:"Photo: nelinadasha.com for ODISSEI",
   head:`New tools for studying life in a <span class="hl">digital, connected</span> society`,
@@ -120,7 +120,7 @@ const WS=[
 ];
 
 /* Budget totals as stated in the plan (line items may differ by rounding) */
-const STATED={data:3052182,observatory:3175226,laboratory:1494504,hub:2542505};
+const STATED={data:3052182,observatory:3175276,laboratory:1494504,hub:2542505};
 
 /* ---------- Message from the Chair ---------- */
 const CHAIR={
@@ -181,22 +181,24 @@ const FIN_TABLE={
   ["Online Panels","observatory","2.1","2.2","PANL, Deepfield","Centerdata, RU-FSW","Centerdata (LISS panel extension)","Macroscope (Centerdata)",500,1823,1882.410,1343],
   ["Netherlands Media Corpus","observatory","2.3, 3.2 (without UL)","","","","","",0,467,518.913,493],
   ["Data Donation","laboratory","1.2","3.3","D3I","","","UvA (benchfees), Macroscope (UU)",185,700,697.597,609],
-  ["Mass Online Experiments","laboratory","3.3","","","","Centerdata (oTree)","",110,173,176.146,99],
+  ["Mass Online Experiments","laboratory","3.3","","","","Centerdata (oTree)","",110,213,176.146,99],
   ["Large Network Tools (POPNET)","laboratory","3.2","3.2 (only UL)","Popnet","","","UvA (benchfees)",88,583,620.762,607],
   ["Coordination","hub","5.3","4.1","SBD, EUR PDI-SSH","EUR","EUR, VU","",566,1150,848.569,1046],
   ["Education","hub","5.2","4.3","","","EUR","",51,484,469.769,573],
-  ["Support","hub","5.1","4.2","FIP, MUW, FAIR, AI4Social, CDIF","UU, EUR","EUR, UU, TUD","UU-FSW",843,1305,1224.168,1528]]
+  ["Support","hub","5.1","4.2","FIP, MUW, FAIR, AI4Social, CDIF","UU, EUR","EUR, UU, TUD","UU-FSW",766,1305,1224.168,1528]],
+ /* Stated totals per year where they differ from the sum of the rounded rows (Theodora, 23 Nov 2026: 2025 = 4,278); null = use the sum */
+ totals:[4278,null,null,null]
 };
 /* Table 2: revenues and structural funding, in thousands of euros, for the same four years */
 const REV_TABLE=[
- ["Core Revenues",[1640,2153,834,829]],
- ["Core Expenditures (included in Table 1)",[1353,2101,800,493]],
- ["Annual Surplus",[287,52,34,336]],
- ["Cumulative Surplus",[287,339,373,709]],
+ ["Core Revenues",[1640,2182,834,829]],
+ ["Core Expenditures (included in Table 1)",[1236,2141,800,493]],
+ ["Annual Surplus",[404,41,34,336]],
+ ["Cumulative Surplus",[404,444,478,814]],
  null,
  ["Structural Funding",[1054,2791,2292,2287]],
- ["Ongoing Funding",[3302,8893,7972,7308]],
- ["Structural Funding as %",["24.19%","23.89%","22.33%","23.84%"]]
+ ["Ongoing Funding",[3225,8933,7972,7308]],
+ ["Structural Funding as %",["24.63%","23.81%","22.33%","23.84%"]]
 ];
 
 const KPI_INTRO=`ODISSEI’s scope has changed over the past year. The award of Macroscope and Deepfield, together with ODISSEI’s growing role in EU proposals, means the infrastructure now covers a larger and more varied portfolio than our current KPI table was designed for. Rather than adding rows to that table, we propose to monitor ODISSEI through eight questions, each answered by one indicator with its current status and a 2027 target.`;
@@ -204,7 +206,7 @@ const KPI=[
  ["Is ODISSEI being used?","Active projects","125 projects","+25% projects",`Currently there are around 125 active projects in 2026. This comprises 67 projects running in SANE, 10 funded projects using the CBS microdata, 9 projects running on the OSSC, 28 projects using the LISS panel, 3 SoDa fellowships and 8 data donation studies using PORT. Our target is 25% growth (156 projects) in 2027 and will be primarily achieved through increased access to sensitive data via SANE.`],
  ["Is data access getting easier?","Percentage gaining access to data within 10 working days from access request to a working SANE environment","33% for 2026","80% for 2027.",`We measure the percentage of proposals which receive access within 10 days of requesting data or by the date as set by the researcher. In 2026, this was achieved for 33% of proposals and our target is 80% for 2027.`],
  ["Is the impact growing?","Publications, citations, and policy impact of supported projects","71 publications in 2026, 24 OpenOverheid mentions, 2,798 cumulative citations.","+20% in each area",`We track the impact of the projects we support in science and policy, and are tracking media impact fully as of 2027. Currently, supported projects have produced 71 publications in 2026 (January to October) and 24 separate documents have mentioned ODISSEI or related work in OpenOverheid. Cumulative citations to ODISSEI-related work now stand at 2,798. Our target is 20% growth in each area through 2027.`],
- ["Is ODISSEI sustainable?","Structural funding share and members committed for the long term","23.89% structural in 2026; 31 of 44 members committed to 2031","22.33% structural; 44 of 44 members committed to 2035 by end of 2028",`Sustainability rests on structural funding, reserves within the 5% rule, and members committing for the long term. Currently, structural funding is 23.89% of the budget (2026), and 31 of 44 members have committed until 2031. Our target is 22.33% structural funding in 2027 and 44 of 44 members committed through 2035 by the end of 2028 as part of the next LSRI application.`],
+ ["Is ODISSEI sustainable?","Structural funding share and members committed for the long term","23.81% structural in 2026; 31 of 44 members committed to 2031","22.33% structural; 44 of 44 members committed to 2035 by end of 2028",`Sustainability rests on structural funding, reserves within the 5% rule, and members committing for the long term. Currently, structural funding is 23.81% of the budget (2026), and 31 of 44 members have committed until 2031. Our target is 22.33% structural funding in 2027 and 44 of 44 members committed through 2035 by the end of 2028 as part of the next LSRI application.`],
  ["Is there strategic alignment?","CBS, SURF, DSW, DEB, and the SSH-Raad to be actively consulted on the strategic work programme annually","4 of 5 were consulted in 2026","All 5 (including SSH-Raad)",`CBS, SURF, DEB, DSW, and the SSH-Raad shape our data, computing and policy environment, and their governance should support ODISSEI’s work. In 2026 we formally reported to and consulted 4 of the 5 on a shared strategic roadmap. Our target is to repeat this with all 5 in 2027.`],
  ["Are users engaged?","Yearly participation in ODISSEI activities","587 unique participants","+15% participation; 40% returning",`We measure engagement as the annual unique participation in ODISSEI activities, such as the conference, summer school, workshops and SoDa consultations. In 2026 this was 587 (not including IPDLN). As of 2027, we will also track the number of users who return to use a service or attend an event within two years of initial contact in order to better measure retention. Our target is at least 40% retention and 15% more participants by 2027.`],
  ["Is ODISSEI positioned internationally?","International proposals joined each year and their success rate","3 proposals in 2026, 67% success","3 a year, 33%+ success rate",`International projects such as CDIF4EOSC, AI4Social, and TRELISS can bring influence in European research infrastructure. In 2026, ODISSEI joined 3 proposals with a 67% success rate, securing €419,000. TRELISS was unsuccessful. Our target is at least 3 proposals a year, each linked to our mission and strategic goals, with a success rate of 33% or higher.`],

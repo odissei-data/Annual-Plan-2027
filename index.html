@@ -792,7 +792,7 @@ html.pdf .band h2{font-size:52px}
 </footer>
 
 
-<script src="content.js?v=20261116b"></script>
+<script src="content.js?v=20261123a"></script>
 <script>
 const eur=n=>"€"+n.toLocaleString("en-GB");
 const PDF=/[?&]pdf\b/.test(location.search);if(PDF)document.documentElement.classList.add("pdf");
@@ -908,7 +908,7 @@ document.getElementById("finText").innerHTML=paras(FINANCE,"sec-lede");
   /* Table 1 as expandable workstreams: subtotals per year, tasks and their funding inside */
   const ft=document.getElementById("finTable");
   const groups=[...WS.map(w=>({id:w.id,name:w.name,color:w.color}))];
-  const total=Y.map((_,i)=>FIN_TABLE.rows.reduce((a,r)=>a+r[8+i],0)); /* totals are the sum of the task rows */
+  const total=Y.map((_,i)=>(FIN_TABLE.totals&&FIN_TABLE.totals[i]!=null)?FIN_TABLE.totals[i]:FIN_TABLE.rows.reduce((a,r)=>a+r[8+i],0)); /* totals are the sum of the task rows, unless a stated total is given */
   const cell=(v,i,tag="span")=>`<${tag} class="y${c27(i)}">${k(v)}</${tag}>`;
   const yrsLine=vals=>`<span class="fx-yrs">${Y.map((y,i)=>y==="2027"?"":`${y}: ${k(vals[i])}`).filter(Boolean).join(" · ")}</span>`;
   const fund=r=>{const f=[["SSHOC-NL",r[2]],["Macroscope",r[3]],["Other projects",r[4]],["2025 core",r[5]],["2026 core",r[6]],["2027 core",r[7]]].filter(x=>x[1]);
